@@ -1,5 +1,6 @@
-* `/SplashContent`
-     * `login/signup prompt`
+* `/`
+     * `splash page`
+          * `user signin/sign up, and search bar`
 * `/login`
      * `LoginForm`
 * `/signup`
